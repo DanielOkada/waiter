@@ -1,0 +1,13 @@
+[project]
+name = "waiter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = [
+    "gymnasium>=1.4.0",
+    "ipykernel<7",
+    "matplotlib>=3.11.2",
+    "pygame>=2.6.1",
+    "pymunk>=7.4.0",
+]
